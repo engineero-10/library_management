@@ -1,0 +1,104 @@
+:root {
+
+    --primary: #4361ee;
+    --primary-dark: #3a56d4;
+    --primary-light: #4895ef;
+    --secondary: #7209b7;
+    --danger: #f72585;
+    --success: #4cc9f0;
+    --warning: #f8961e;
+    --info: #3a86ff;
+    --dark: #1b263b;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+    --light-gray: #e9ecef;
+
+
+    --border-radius: 10px;
+    --box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: white;
+}
+
+#container {
+    padding: 15px;
+    background: var(--light-gray);
+    width: 500px;
+    margin: 100px auto;
+    border-radius: 6px;
+    box-shadow: var(--box-shadow);
+    font-family: cursive;
+}
+
+#container h1 {
+    color: var(--primary);
+    text-align: center;
+    padding: 20px;
+}
+
+.content {
+    margin: 10px;
+    max-width: 400px;
+    padding: 10px;
+}
+
+.content h2 {
+    color: black;
+    margin: 15px 0;
+    border-bottom: 1px var(--dark) solid;
+}
+
+.content span {
+    color: var(--info);
+}
+
+.action {
+    text-align: center;
+    margin: 25px 0 10px 0;
+}
+
+.action .home {
+    padding: 8px 10px;
+    color: var(--primary-light);
+    font-weight: bold;
+    border: 2px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.action .home:hover {
+    background-color: var(--primary-light);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.action .logout {
+    padding: 8px 10px;
+    color: #f72525;
+    font-weight: bold;
+    border: 2px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.action .logout:hover {
+    background-color: #f72525;
+    color: white;
+    transform: translateY(-3px);
+}

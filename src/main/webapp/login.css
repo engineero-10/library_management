@@ -1,0 +1,137 @@
+:root {
+
+    --primary: #4361ee;
+    --primary-dark: #3a56d4;
+    --primary-light: #4895ef;
+    --secondary: #7209b7;
+    --danger: #f72585;
+    --success: #4cc9f0;
+    --warning: #f8961e;
+    --info: #3a86ff;
+    --dark: #1b263b;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+    --light-gray: #e9ecef;
+
+
+    --border-radius: 10px;
+    --box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    background-attachment: fixed;
+}
+
+.error-message {
+    color: #fa3232;
+}
+
+.auth-container {
+    max-width: 500px;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.auth-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 2px solid var(--light-gray);
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    transition: var(--transition);
+    background-color: white;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.2);
+    outline: none;
+}
+
+.button-group {
+    margin: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.button-group button {
+    width: 155px;
+    height: 47px;
+    padding: 10px 35px;
+    background-color: var(--primary);
+    color: white;
+    transition: .3s;
+    border: 1px solid var(--primary);
+    border-radius: var(--border-radius);
+}
+
+.button-group button:hover {
+    color: white;
+    background-color: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.button-group a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 165px;
+    height: 47px;
+    padding: 10px 35px;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    border-radius: var(--border-radius);
+    transition: .3s;
+
+}
+
+.button-group a:hover {
+    background-color: var(--primary);
+    transform: translateY(-3px);
+    color: white;
+}

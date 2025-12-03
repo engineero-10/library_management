@@ -1,0 +1,141 @@
+:root {
+
+    --primary: #4361ee;
+    --primary-dark: #3a56d4;
+    --primary-light: #4895ef;
+    --secondary: #7209b7;
+    --danger: #f72585;
+    --success: #4cc9f0;
+    --warning: #f8961e;
+    --info: #3a86ff;
+    --dark: #1b263b;
+    --light: #f8f9fa;
+    --gray: #6c757d;
+    --light-gray: #e9ecef;
+
+
+    --border-radius: 10px;
+    --box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    background-attachment: fixed;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 i {
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    padding: 8px 10px;
+    color: var(--primary);
+    font-size: 16px;
+}
+
+.header span {
+    position: absolute;
+    color: var(--primary);
+    transform: translate(3px, -4px);
+    font-size: 29px;
+}
+
+.user-actions a .logout {
+    padding: 8px 10px;
+    color: #f72525;
+    font-weight: bold;
+    border: 2px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.user-actions a .logout:hover {
+    background-color: #f72525;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.user-actions a .home {
+    padding: 8px 10px;
+    color: var(--primary);
+    font-weight: bold;
+    border: 2px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.user-actions a .home:hover {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.book-container {
+    width: 90%;
+    margin: 100px auto;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    font-family: system-ui;
+}
+
+.main-row {
+    height: 65px;
+    background: var(--light-gray);
+}
+
+.main-row td {
+    color: var(--primary);
+    margin: 12px;
+    font-weight: 600;
+    padding: 15px 0;
+    font-size: 17px;
+}
+
+.book-row {
+    height: 50px;
+    background: var(--light);
+}
+
+.book-row td {
+    color: black;
+    margin: 12px;
+    padding: 10px 0;
+    font-size: 17px;
+}
