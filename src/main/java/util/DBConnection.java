@@ -5,9 +5,18 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DBConnection {
-    private static final String url = "jdbc:mysql://localhost:3306/library_management";
-    private static final String user = "root";
-    private static final String password = "1204";
+    private static final String url = String.format(
+            "jdbc:mysql://%s:%s/%s?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC",
+            environmentValue("DB_HOST", "localhost"),
+            environmentValue("DB_PORT", "3306"),
+            environmentValue("DB_NAME", "library_management"));
+    private static final String user = environmentValue("DB_USER", "root");
+    private static final String password = environmentValue("DB_PASSWORD", "1204");
+
+    private static String environmentValue(String name, String defaultValue) {
+        String value = System.getenv(name);
+        return value == null || value.isBlank() ? defaultValue : value;
+    }
 
     public static Connection getConnection() {
         Connection connection = null;

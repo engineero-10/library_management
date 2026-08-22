@@ -1,0 +1,39 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: library-management-db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-library_management}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-1204}
+    ports:
+      - "3307:3306"
+    volumes:
+      - library-db-data:/var/lib/mysql
+      - ./library_management.sql:/docker-entrypoint-initdb.d/library_management.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$${MYSQL_ROOT_PASSWORD} --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: library-management-backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: ${DB_NAME:-library_management}
+      DB_USER: root
+      DB_PASSWORD: ${DB_ROOT_PASSWORD:-1204}
+    ports:
+      - "8080:8080"
+
+volumes:
+  library-db-data:
